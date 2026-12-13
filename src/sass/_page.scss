@@ -450,3 +450,69 @@
 .extras-notes p:last-child {
 	margin-bottom: 0;
 }
+.xxl::before {
+	content: "standard / XXL";
+	font-size: 1.6rem;
+	color: gray;
+	position: relative;
+	top: -40px;
+	left: 110px;
+}
+.new::before {
+	content: "NOWOŚĆ";
+	background-color: $main-red;
+	padding: 5px;
+	font-size: 1.4rem;
+	color: $pure-white;
+	position: relative;
+	top: -9px;
+	right: -330px;
+}
+.new_item::before {
+	content: "NOWOŚĆ";
+	background-color: $docs-color;
+	padding: 5px;
+	font-size: 1.2rem;
+	color: $pure-white;
+	position: absolute;
+	top: 265px;
+	left: 210px;
+	transform: rotate(-10deg);
+	font-weight: 500;
+}
+@media (max-width: 991px) {
+	.new_item::before {
+		background-color: $main-red;
+		left: 270px;
+	}
+	@media (max-width: 900px) {
+		.new_item::before {
+			left: 245px;
+		}
+	}
+	@media (max-width: 870px) {
+		.new_item::before {
+			left: 240px;
+		}
+	}
+	@media (max-width: 805px) {
+		.new_item::before {
+			left: 230px;
+		}
+	}
+	@media (max-width: 754px) {
+		.new_item::before {
+			left: 245px;
+		}
+	}
+	@media (max-width: 700px) {
+		.new_item::before {
+			left: 225px;
+		}
+	}
+	@media (max-width: 600px) {
+		.new_item::before {
+			left: 215px;
+		}
+	}
+}
