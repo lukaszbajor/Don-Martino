@@ -484,38 +484,7 @@
 	margin-left: 10px;
 }
 @media (max-width: 991px) {
-	.new_item::before {
+	.new_item {
 		background-color: $main-red;
-		left: 270px;
 	}
-	// @media (max-width: 900px) {
-	// 	.new_item::before {
-	// 		left: 245px;
-	// 	}
-	// }
-	// @media (max-width: 870px) {
-	// 	.new_item::before {
-	// 		left: 240px;
-	// 	}
-	// }
-	// @media (max-width: 805px) {
-	// 	.new_item::before {
-	// 		left: 230px;
-	// 	}
-	// }
-	// @media (max-width: 754px) {
-	// 	.new_item::before {
-	// 		left: 245px;
-	// 	}
-	// }
-	// @media (max-width: 700px) {
-	// 	.new_item::before {
-	// 		left: 225px;
-	// 	}
-	// }
-	// @media (max-width: 600px) {
-	// 	.new_item::before {
-	// 		left: 215px;
-	// 	}
-	// }
 }

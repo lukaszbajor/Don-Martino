@@ -213,6 +213,19 @@
 			opacity: 0;
 			transform: rotateY(-180deg);
 		}
+		&__btn {
+			transition: 0.3s;
+
+			span {
+				margin-left: 5px;
+				display: inline-block;
+				transition: transform 0.3s ease;
+			}
+
+			&:hover span {
+				transform: translateX(5px);
+			}
+		}
 
 		&__link {
 			a:hover {
