@@ -116,7 +116,7 @@
 		text-decoration: none;
 		transition: 0.3s;
 
-		i {
+		span {
 			transition: transform 0.3s;
 		}
 
@@ -124,7 +124,7 @@
 			background-color: transparent;
 			color: $pure-white;
 
-			i {
+			span {
 				transform: translateX(6px);
 			}
 		}
